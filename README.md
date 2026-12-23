@@ -2,6 +2,8 @@
 
 A responsive admin dashboard for an e-commerce store, built with React, Vite and Tailwind CSS. It includes product, order and customer management, an analytics overview with charts, a settings page, and a simple demo authentication flow.
 
+🔗 **Live Demo:** [nova-dashbord.vercel.app](https://nova-dashbord.vercel.app/)
+
 ## ✨ Features
 
 - **Dashboard overview** — key stats (revenue, orders, customers, products), sales chart, top products and recent orders.
